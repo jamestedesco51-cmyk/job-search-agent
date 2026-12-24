@@ -17,7 +17,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "indie-io",
@@ -37,7 +37,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "wellwithall-founder",
@@ -57,7 +57,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "aims",
@@ -77,7 +77,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "create",
@@ -97,7 +97,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "generational-wellness",
@@ -117,7 +117,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "with-beverage",
@@ -137,7 +137,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "startup-for",
@@ -157,7 +157,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "proving",
@@ -177,7 +177,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "early-bet",
@@ -197,7 +197,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "right-the",
@@ -217,7 +217,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "more",
@@ -237,7 +237,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "sean-goldsmith",
@@ -257,7 +257,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "the-zero",
@@ -277,7 +277,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "proof",
@@ -297,67 +297,87 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "brightfield-group",
-    "brand": "Brightfield Group",
+    "id": "china",
+    "brand": "China",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Mentioned in BevNet coverage. Context: consumer trends shaping beverages in 2027 \u2013 brightfield group q4 2026 brightfield group\u2019s 2027 beverage trends report identifies five emerging themes that could shape beverage innovation in the year a",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: any called evisu international. a lot of the jeans made today are often made in china, no longer made on the shuttle looms that [founder hidehiko] yamane used to make, like, 14 pai",
     "linkedin": "",
     "instagram": "",
     "website": "",
+    "industry": "Fashion / Menswear / Culture",
+    "revenue_est": "",
+    "score": 10,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "hidehiko",
+    "brand": "Hidehiko",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: oday are often made in china, no longer made on the shuttle looms that [founder hidehiko] yamane used to make, like, 14 pairs of jeans per day by hand,\u201d mumper says. \u201cthere are som",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Fashion / Menswear / Culture",
+    "revenue_est": "",
+    "score": 10,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "yamane",
+    "brand": "Yamane",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ften made in china, no longer made on the shuttle looms that [founder hidehiko] yamane used to make, like, 14 pairs of jeans per day by hand,\u201d mumper says. \u201cthere are some heritage",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Fashion / Menswear / Culture",
+    "revenue_est": "",
+    "score": 10,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "fishwife-anna-parmelee",
+    "brand": "Fishwife",
+    "founder": "Becca Millstein",
+    "contact": "Anna Parmelee",
+    "contact_title": "Head of Growth",
+    "gap": "Fishwife has one of the strongest brand identities in DTC food. The product is differentiated, the community is committed, and the brand equity is real. There is no dedicated partnerships operator. Commercial strategy is still founder-dependent. The collab and brand integration potential here is significant and untapped.",
+    "linkedin": "https://linkedin.com/in/anna-parmelee",
+    "instagram": "https://instagram.com/eatfishwife",
+    "website": "https://eatfishwife.com",
     "industry": "Food & Beverage / DTC",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "BevNet discovery",
+    "revenue_est": "$5M-10M",
+    "score": 9,
+    "notes": "No posted role - direct outreach",
     "region": "US",
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "martens",
-    "brand": "Martens",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: aren't many footwear partnerships that feel quite as natural as st\u00fcssy and dr. martens. both brands have spent decades dressing people who tend to march to the beat of their own d",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Fashion / Menswear / Culture",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "both",
-    "brand": "Both",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: any footwear partnerships that feel quite as natural as st\u00fcssy and dr. martens. both brands have spent decades dressing people who tend to march to the beat of their own drum, whet",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Fashion / Menswear / Culture",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "highsnobiety-david-fischer",
@@ -377,7 +397,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "heart---soil-paul-saladino",
@@ -397,7 +417,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "howler-brothers-adam-olson",
@@ -417,7 +437,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "surely-brandon-joldersma",
@@ -437,7 +457,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "4-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "gorgie-michelle-cordeiro-grant",
@@ -457,7 +477,7 @@
     "fractional_role": "Fractional Head of Influencer & Creator Partnerships",
     "headcount": "15-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "sunwink-eliza-ganesh",
@@ -477,7 +497,7 @@
     "fractional_role": "Fractional CMO / Head of Brand Partnerships",
     "headcount": "12",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "pilgrim-surf---supply-chris-gentile",
@@ -497,7 +517,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & Retail Expansion",
     "headcount": "7-9",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "bandit-running-nils-arend",
@@ -517,7 +537,7 @@
     "fractional_role": "Fractional Brand & Partnerships Operator",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "popagenda-gen-miller",
@@ -537,7 +557,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "midwest-games-adam-orth",
@@ -557,7 +577,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "dieux-skin-charlotte-palermino",
@@ -577,7 +597,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "whitethorn-games-matthew-white",
@@ -597,7 +617,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "pangaia-amanda-parkes",
@@ -617,7 +637,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "represent-george-heaton",
@@ -637,7 +657,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "lomi-matt-bertulli",
@@ -657,7 +677,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "canopy-ken-berkun",
@@ -677,7 +697,7 @@
     "fractional_role": "Fractional GTM Strategist",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "aura-bora-paul-voge",
@@ -697,7 +717,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships",
     "headcount": "15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "odyssey-elixir-scott-frohman",
@@ -717,7 +737,7 @@
     "fractional_role": "Fractional Head of Creator & Brand Partnerships",
     "headcount": "10-18",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "wynk-casey-parzych",
@@ -737,7 +757,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM Strategy",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "alder-apparel-mikayla-wujec",
@@ -757,7 +777,7 @@
     "fractional_role": "Fractional Head of Partnerships / Fractional CMO",
     "headcount": "6",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "akupara-games-david-logan",
@@ -777,7 +797,7 @@
     "fractional_role": "Fractional Head of Business Development & Developer Partnerships",
     "headcount": "20-44",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "matter-of-fact-paul-baek",
@@ -797,7 +817,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships / Fractional CMO",
     "headcount": "16",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "corridor-nyc-dan-snyder",
@@ -817,7 +837,7 @@
     "fractional_role": "Fractional Head of Partnerships & Brand Strategy",
     "headcount": "17",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "adsum-pete-macnee",
@@ -837,7 +857,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships",
     "headcount": "5-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "metalwood-studio-cole-young",
@@ -857,7 +877,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM Strategy",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "blackstock---weber-chris-echevarria",
@@ -877,7 +897,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM",
     "headcount": "7",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "paravel-indr--rockefeller",
@@ -897,7 +917,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "pakt-chad-rubin",
@@ -917,7 +937,7 @@
     "fractional_role": "Fractional Brand & GTM Operator",
     "headcount": "3-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "janji-dave-spandorfer",
@@ -937,7 +957,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "museum-of-peace-and-quiet-aaron-bondarof",
@@ -957,7 +977,7 @@
     "fractional_role": "Fractional Brand Partnerships & Collabs",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "blackbird-spyplane-jonah-weiner",
@@ -977,7 +997,7 @@
     "fractional_role": "Fractional Commercial Partnerships",
     "headcount": "2-5",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "ghostly-international-sam-valenti-iv",
@@ -997,15 +1017,15 @@
     "fractional_role": "Fractional Brand Partnerships & Licensing",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "beyond",
-    "brand": "Beyond",
+    "id": "sleeves-womb",
+    "brand": "Sleeves WOMB",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: m camouflage print developed for the partnership and large co-branded graphics. beyond apparel and accessories, the capsule extends into eyewear and on-mountain equipment, playing",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: tokyo\u2019s womb is selling t-shirts in 12-inch record sleeves womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes fo",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1017,15 +1037,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "references",
-    "brand": "References",
+    "id": "tokyo",
+    "brand": "TOKYO",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: he label\u2019s graphic language and set alongside signature icecream core graphics. references to american youth culture and \u201990s skatewear round out the seasonal direction, balancing",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: tokyo\u2019s womb is selling t-shirts in 12-inch record sleeves womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes fo",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1037,15 +1057,55 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "america",
-    "brand": "America",
+    "id": "isness-music",
+    "brand": "ISNESS MUSIC",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ple who both love this outdoor brand and spend most of their time wearing it in america's biggest city.do you think the north face understands the fanbase it has in new york?wallie",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: tokyo\u2019s womb is selling t-shirts in 12-inch record sleeves womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes fo",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "japanese",
+    "brand": "Japanese",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes folded inside a 12-inch sleeve, down to the custom obi strip",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "but-may",
+    "brand": "But May",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: est we forget) have always been icky for some of the more \u201ceat the rich\u201d crowd. but may\u2019s \u201ccostume art\u201d edition \u2014\u00a0and the gala\u2019s \u201cfashion is art\u201d dress code \u2014 was especially contro",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1057,15 +1117,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "apparelthe",
-    "brand": "ApparelThe",
+    "id": "costume-art",
+    "brand": "Costume Art",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ittle more going on, there's plenty here to accessorize your way out of winter.\u00a0apparelthe apparel side is where the sale gets dangerous for anyone trying to exercise a bit of rest",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: et) have always been icky for some of the more \u201ceat the rich\u201d crowd. but may\u2019s \u201ccostume art\u201d edition \u2014\u00a0and the gala\u2019s \u201cfashion is art\u201d dress code \u2014 was especially controversial bec",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1077,15 +1137,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "were",
-    "brand": "Were",
+    "id": "amazon",
+    "brand": "Amazon",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: her meets a nearly black swoosh, matching heel tab, and chunky black sole unit. were it not for the little yellow insignias pertaining to its weatherproofing capabilities, nike's s",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: s art\u201d dress code \u2014 was especially controversial because its lead sponsors were amazon founder jeff bezos and lauren s\u00e1nchez bezos.\u00a0\u00a0that the duo would be involved here isn\u2019t shock",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1097,15 +1157,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "american",
-    "brand": "American",
+    "id": "jeff-bezos",
+    "brand": "Jeff Bezos",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: eatherproofing capabilities, nike's sneaker could almost pass for a relic of an american workwear brand's back catalog.the air force 1's familiar leather exterior conceals a waterp",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: de \u2014 was especially controversial because its lead sponsors were amazon founder jeff bezos and lauren s\u00e1nchez bezos.\u00a0\u00a0that the duo would be involved here isn\u2019t shocking, given that",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1117,15 +1177,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "the-air",
-    "brand": "The Air",
+    "id": "lauren",
+    "brand": "Lauren",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: aker could almost pass for a relic of an american workwear brand's back catalog.the air force 1's familiar leather exterior conceals a waterproof gore-tex membrane, while its custo",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ally controversial because its lead sponsors were amazon founder jeff bezos and lauren s\u00e1nchez bezos.\u00a0\u00a0that the duo would be involved here isn\u2019t shocking, given that their 2025 ven",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1137,15 +1197,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "the-wanama",
-    "brand": "The Wanama",
+    "id": "bezos",
+    "brand": "Bezos",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: there's a certain appeal to a boot that looks like it's already lived a little. the wanama leather upper gives it a worn-in character, while the steel toe and chunky sole keep thin",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: was especially controversial because its lead sponsors were amazon founder jeff bezos and lauren s\u00e1nchez bezos.\u00a0\u00a0that the duo would be involved here isn\u2019t shocking, given that thei",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1157,15 +1217,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "ralph-lauren",
-    "brand": "Ralph Lauren",
+    "id": "josh",
+    "brand": "Josh",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: moment is an american formerly employed by archetypal americana-heritage brand ralph lauren. michael rider\u2019s celine is the best example of french-americana, in the sense that his",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ary, this mini-movie is almost painfully self-aware, showing sabrina carpenter, josh o'connor, drew starkey, camille cottin and sophie wilde auditioning to play anderson \u2014 right do",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1177,15 +1237,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "michael-rider",
-    "brand": "Michael Rider",
+    "id": "connor",
+    "brand": "Connor",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: american formerly employed by archetypal americana-heritage brand ralph lauren. michael rider\u2019s celine is the best example of french-americana, in the sense that his collections gi",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: is mini-movie is almost painfully self-aware, showing sabrina carpenter, josh o'connor, drew starkey, camille cottin and sophie wilde auditioning to play anderson \u2014 right down to t",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1197,27 +1257,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "celine",
-    "brand": "Celine",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: y employed by archetypal americana-heritage brand ralph lauren. michael rider\u2019s celine is the best example of french-americana, in the sense that his collections give us not just g",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Fashion / Menswear / Culture",
-    "revenue_est": "",
-    "score": 8,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "joystick-ventures",
@@ -1237,7 +1277,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "fellow-traveller-chris-wright",
@@ -1257,7 +1297,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "beehiiv-tyler-denk",
@@ -1277,7 +1317,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "criquet-shirts-billy-nachman",
@@ -1297,7 +1337,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "freedom-games",
@@ -1317,7 +1357,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "ganni-ditte-reffstrup",
@@ -1337,7 +1377,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "monocle-tyler-brule",
@@ -1357,7 +1397,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "public-goods-morgan-hirsh",
@@ -1377,7 +1417,7 @@
     "fractional_role": "Fractional Head of Brand",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "graffiti-games-mihalis-belantis",
@@ -1397,7 +1437,7 @@
     "fractional_role": "Fractional Head of BD & Publisher Relations",
     "headcount": "1-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "dehen-1920-gary-hilde",
@@ -1417,7 +1457,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & Creator Strategy",
     "headcount": "11-35",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "abroad",
@@ -1437,7 +1477,7 @@
     "fractional_role": "Fractional Partnerships & Brand",
     "headcount": "2-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "ciele-athletics-mike-giles",
@@ -1457,7 +1497,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "rabbit-running-monica-devreese",
@@ -1477,7 +1517,7 @@
     "fractional_role": "Fractional Brand & GTM",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "awake-ny-angelo-baque",
@@ -1497,7 +1537,7 @@
     "fractional_role": "Fractional Brand & Partnerships Operator",
     "headcount": "5-12",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "noon-goons-andrew-morrison",
@@ -1517,7 +1557,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "3-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "dirt-kate-lindsay",
@@ -1537,7 +1577,7 @@
     "fractional_role": "Fractional Brand & Partnerships",
     "headcount": "2-5",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "every-dan-shipper",
@@ -1557,7 +1597,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "numero-group-ken-shipley",
@@ -1577,7 +1617,7 @@
     "fractional_role": "Fractional Brand & Commercial Partnerships",
     "headcount": "5-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "indify-will-huston",
@@ -1597,7 +1637,7 @@
     "fractional_role": "Fractional GTM & Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "rogue-territory-kyle-mowat",
@@ -1617,7 +1657,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "3-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "imogene---willie-matt-eddmenson",
@@ -1637,7 +1677,7 @@
     "fractional_role": "Fractional GTM & Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "billykirk-chris-bray",
@@ -1657,7 +1697,7 @@
     "fractional_role": "Fractional Brand & Commercial Partnerships",
     "headcount": "3-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "humble-games",
@@ -1677,7 +1717,7 @@
     "fractional_role": "Fractional Brand Partnerships & Creator",
     "headcount": "20-50",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "playstack-harvey-elliott",
@@ -1697,7 +1737,7 @@
     "fractional_role": "Fractional Brand & Creator Partnerships (US)",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "blind-barber-jeff-laub",
@@ -1717,7 +1757,7 @@
     "fractional_role": "Fractional Brand & Experiential Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "unitedmasters-steve-stoute",
@@ -1737,7 +1777,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "dice-phil-hutcheon",
@@ -1757,7 +1797,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "puck-jon-kelly",
@@ -1777,7 +1817,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "outdoor-voices",
@@ -1797,7 +1837,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "tecovas-paul-hedrick",
@@ -1817,7 +1857,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "splitgate",
@@ -1837,7 +1877,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "these",
@@ -1857,7 +1897,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "visiting",
@@ -1877,15 +1917,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "limited",
-    "brand": "Limited",
+    "id": "jake",
+    "brand": "Jake",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1897,15 +1937,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "edition",
-    "brand": "Edition",
+    "id": "paul",
+    "brand": "Paul",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1917,15 +1957,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "madonna",
-    "brand": "Madonna",
+    "id": "cedric",
+    "brand": "Cedric",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1937,15 +1977,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "candles",
-    "brand": "Candles",
+    "id": "doumbe",
+    "brand": "Doumbe",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1957,15 +1997,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "smells",
-    "brand": "Smells",
+    "id": "livestream",
+    "brand": "Livestream",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1977,15 +2017,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "selling",
-    "brand": "Selling",
+    "id": "watch",
+    "brand": "Watch",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1997,15 +2037,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "here",
-    "brand": "Here",
+    "id": "view",
+    "brand": "View",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: these limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboa",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2017,15 +2057,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "left",
-    "brand": "Left",
+    "id": "boxing",
+    "brand": "Boxing",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: limited-edition madonna candles from boy smells are selling out: here\u2019s what\u2019s\u00a0left \n\nall products and services featured are independently chosen by editors. however, billboard ma",
+    "gap": "Independent music entity with commercial potential. Context: jake paul vs. cedric doumbe livestream: how to watch the pay-per-view boxing\u00a0event\u00a0online \n\nall products and services featured are independently chosen by editors. however, billboa",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2037,15 +2077,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "zoom-air",
-    "brand": "Zoom Air",
+    "id": "anta-basketball",
+    "brand": "ANTA Basketball",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: t. where the last shoe used a full-length zoom strobel unit, the 6 concentrates zoom air in the forefoot. jordan brand paired softer reactx ls foam along the inside edge with firme",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: he multiyear partnership also gives brown a role as chief innovation officer of anta basketball. house of heat reports that the companies are still working out the final terms.owne",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2057,15 +2097,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "reactx",
-    "brand": "ReactX",
+    "id": "house",
+    "brand": "House",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: l unit, the 6 concentrates zoom air in the forefoot. jordan brand paired softer reactx ls foam along the inside edge with firmer cushlon on the outside. the idea is to give don\u010di\u0107",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: nership also gives brown a role as chief innovation officer of anta basketball. house of heat reports that the companies are still working out the final terms.ownership was the rea",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2077,15 +2117,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "cushlon",
-    "brand": "Cushlon",
+    "id": "heat",
+    "brand": "Heat",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ot. jordan brand paired softer reactx ls foam along the inside edge with firmer cushlon on the outside. the idea is to give don\u010di\u0107 a softer surface to push off from and a firmer ed",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: lso gives brown a role as chief innovation officer of anta basketball. house of heat reports that the companies are still working out the final terms.ownership was the reason brown",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2097,15 +2137,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "technical",
-    "brand": "Technical",
+    "id": "stuffed",
+    "brand": "Stuffed",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: and the slopes, serving as the final release of palace\u2019s holiday 2026 calendar. technical shapes cut for mountain conditions lead the range, tied together by a custom camouflage pr",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ntain research and wander .etc\u2019s first campaign together might be the backpack. stuffed with rope and brightly colored bundles, it\u2019s nearly as big as the person carrying it. down a",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2117,15 +2157,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "adam-todhunter",
-    "brand": "Adam Todhunter",
+    "id": "jump",
+    "brand": "JUMP",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: into eyewear and on-mountain equipment, playing to oakley\u2019s heritage in optics. adam todhunter\u2019s campaign follows palace riders shawn powers and jamal smith alongside rome riders m",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: uta\u201d was jo0ji\u2019s first anime tie-in.the collaboration is the 63rd entry in the jump mv series.weekly shonen jump has taken yuji itadori back to the page. a new jujutsu kaisen musi",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2137,15 +2177,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "shawn-powers",
-    "brand": "Shawn Powers",
+    "id": "weekly-shonen",
+    "brand": "Weekly Shonen",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: to oakley\u2019s heritage in optics. adam todhunter\u2019s campaign follows palace riders shawn powers and jamal smith alongside rome riders micah coville and lily calabrese, the latter two",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: \u2019s first anime tie-in.the collaboration is the 63rd entry in the jump mv series.weekly shonen jump has taken yuji itadori back to the page. a new jujutsu kaisen music video trades",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2157,15 +2197,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "minas-tirith",
-    "brand": "Minas Tirith",
+    "id": "tokyo",
+    "brand": "Tokyo",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: nd the lord of the rings. home goods include a sauron helmet incense holder and minas tirith bookends, while apparel spans a pullover with a landscape print stretching across the c",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: tokyo\u2019s womb is selling t-shirts in 12-inch record sleeves womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes fo",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2177,15 +2217,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "kith-app",
-    "brand": "Kith App",
+    "id": "womb",
+    "brand": "WOMB",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: monday program, in kith stores in new york, london, paris and tokyo, and on the kith app.icecream pre-spring 2027 collectionpharrell williams\u2019 icecream has introduced its pre-sprin",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: tokyo\u2019s womb is selling t-shirts in 12-inch record sleeves womb tokyo and isness music are packing their first collaborative t-shirts like japanese vinyl records. each tee comes fo",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2197,55 +2237,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "icecream-pre",
-    "brand": "ICECREAM Pre",
+    "id": "trevor-noah",
+    "brand": "Trevor Noah",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ogram, in kith stores in new york, london, paris and tokyo, and on the kith app.icecream pre-spring 2027 collectionpharrell williams\u2019 icecream has introduced its pre-spring 2027 co",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Streetwear / Fashion / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "collectionpharrell-williams",
-    "brand": "CollectionPharrell Williams",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: new york, london, paris and tokyo, and on the kith app.icecream pre-spring 2027 collectionpharrell williams\u2019 icecream has introduced its pre-spring 2027 collection, drawing on amer",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Streetwear / Fashion / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "nvidia",
-    "brand": "Nvidia",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: akeover approaches, according to its co-founder, before agreeing this summer to nvidia\u2019s $12.9 billion offer.then there are deals where the buyer walked away. openai, which has sna",
+    "gap": "Creator economy platform or brand with commercial potential. Context: es: the online attention has already catapulted them from relative obscurity to trevor noah's podcast, snl and the vatican.\"it gives them a huge platform. it makes them very influe",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2257,15 +2257,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "cathedral",
-    "brand": "Cathedral",
+    "id": "vatican",
+    "brand": "Vatican",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: in their models, said tuesday it is partnering with an ai cybersecurity startup cathedral following a hack of mercor\u2019s systems in recent weeks.mercor said cathedral\u2019s cyber ai mode",
+    "gap": "Creator economy platform or brand with commercial potential. Context: y catapulted them from relative obscurity to trevor noah's podcast, snl and the vatican.\"it gives them a huge platform. it makes them very influential,\" sen. adam schiff (d-calif.)",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2277,7 +2277,47 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "adam-schiff",
+    "brand": "Adam Schiff",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: e vatican.\"it gives them a huge platform. it makes them very influential,\" sen. adam schiff (d-calif.) told axios about the incoming freshmen's massive online followings. \"they'll",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Media",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "calif",
+    "brand": "Calif",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: ives them a huge platform. it makes them very influential,\" sen. adam schiff (d-calif.) told axios about the incoming freshmen's massive online followings. \"they'll be huge contrib",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Media",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
   },
   {
     "id": "axios",
@@ -2285,7 +2325,7 @@
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: , drastically shortening the runway many presumed they would have, sources tell axios.why it matters: a fresh wave of ai-assisted cryptography research is accelerating a timeline s",
+    "gap": "Creator economy platform or brand with commercial potential. Context: uge platform. it makes them very influential,\" sen. adam schiff (d-calif.) told axios about the incoming freshmen's massive online followings. \"they'll be huge contributors to gett",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2297,7 +2337,27 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "detroit",
+    "brand": "Detroit",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: ially el-sayed. he took advantage of a thriving creator scene, with a hotbed in detroit, and worked with more than 200 influencers. he sat down with style and music-focused creator",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Media",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
   },
   {
     "id": "tools",
@@ -2317,7 +2377,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "boringlaunch",
@@ -2337,7 +2397,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "boost",
@@ -2357,7 +2417,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "headsup",
@@ -2377,67 +2437,87 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "stay",
-    "brand": "Stay",
+    "id": "john",
+    "brand": "John",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: ar.\n\n tools of the week\n boringlaunch \u2014 boost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visual stock research that builds conviction fast\n founder",
+    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: john and brenda romero on the games industry crisis | best of 2026  gamesindustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're s",
     "linkedin": "",
     "instagram": "",
     "website": "",
-    "industry": "Creator Economy / Startup",
+    "industry": "Gaming / Indie Publishing",
     "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
+    "score": 4,
+    "notes": "Gaming industry discovery",
     "region": "US",
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "stockdrifts",
-    "brand": "StockDrifts",
+    "id": "brenda",
+    "brand": "Brenda",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: ringlaunch \u2014 boost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visual stock research that builds conviction fast\n founder of the week\n\n\n\njesse hanley",
+    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: john and brenda romero on the games industry crisis | best of 2026  gamesindustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're s",
     "linkedin": "",
     "instagram": "",
     "website": "",
-    "industry": "Creator Economy / Startup",
+    "industry": "Gaming / Indie Publishing",
     "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
+    "score": 4,
+    "notes": "Gaming industry discovery",
     "region": "US",
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
-    "id": "visual",
-    "brand": "Visual",
+    "id": "romero",
+    "brand": "Romero",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: oost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visual stock research that builds conviction fast\n founder of the week\n\n\n\njesse hanley runs a 7-figu",
+    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: john and brenda romero on the games industry crisis | best of 2026  gamesindustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're s",
     "linkedin": "",
     "instagram": "",
     "website": "",
-    "industry": "Creator Economy / Startup",
+    "industry": "Gaming / Indie Publishing",
     "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
+    "score": 4,
+    "notes": "Gaming industry discovery",
     "region": "US",
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
+  },
+  {
+    "id": "gamesindustry",
+    "brand": "GamesIndustry",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: john and brenda romero on the games industry crisis | best of 2026  gamesindustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're s",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Gaming / Indie Publishing",
+    "revenue_est": "",
+    "score": 4,
+    "notes": "Gaming industry discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-24"
   },
   {
     "id": "happy",
@@ -2457,27 +2537,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "gamesindustry",
-    "brand": "GamesIndustry",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: happy holidays from gamesindustry.biz  to follow on from our annual year in numbers, i wanted to share some more specific numbers from gamesindustry.biz, as the team prepares to cl",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Gaming / Indie Publishing",
-    "revenue_est": "",
-    "score": 4,
-    "notes": "Gaming industry discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "year",
@@ -2497,7 +2557,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   },
   {
     "id": "numbers",
@@ -2517,66 +2577,6 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "opinion",
-    "brand": "Opinion",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: do game subscription platforms owe developers more? | opinion  the role and influence of video game subscription services has become quite the industry talking point. are services",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Gaming / Indie Publishing",
-    "revenue_est": "",
-    "score": 4,
-    "notes": "Gaming industry discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "pass",
-    "brand": "Pass",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: services has become quite the industry talking point. are services like pc game pass, playstation network, and apple arcade and publisher portals like ea play a win-win for studios",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Gaming / Indie Publishing",
-    "revenue_est": "",
-    "score": 4,
-    "notes": "Gaming industry discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
-  },
-  {
-    "id": "playstation",
-    "brand": "PlayStation",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging studio or publisher discovered via gaming industry press. Context: es has become quite the industry talking point. are services like pc game pass, playstation network, and apple arcade and publisher portals like ea play a win-win for studios, play",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Gaming / Indie Publishing",
-    "revenue_est": "",
-    "score": 4,
-    "notes": "Gaming industry discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-23"
+    "added_date": "2026-12-24"
   }
 ]
