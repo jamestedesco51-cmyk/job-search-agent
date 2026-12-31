@@ -17,7 +17,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "taste-radio",
@@ -37,7 +37,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "barry-knows",
@@ -57,7 +57,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "best",
@@ -77,7 +77,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "hard-truths",
@@ -97,7 +97,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "years",
@@ -117,7 +117,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "cpg-everyone",
@@ -137,7 +137,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "will-create",
@@ -157,7 +157,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "the-next",
@@ -177,7 +177,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "breakout-cpg",
@@ -197,7 +197,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "predictions",
@@ -217,7 +217,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "will",
@@ -237,87 +237,27 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "wellwithall-founder",
-    "brand": "WellWithAll Founder",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Mentioned in BevNet coverage. Context: wellwithall founder aims to create \u201cgenerational wellness\u201d with beverage startup for more than 20 years, demond martin helped build brands from the financial end as a senior partner at adage capital m",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
+    "id": "fishwife-anna-parmelee",
+    "brand": "Fishwife",
+    "founder": "Becca Millstein",
+    "contact": "Anna Parmelee",
+    "contact_title": "Head of Growth",
+    "gap": "Fishwife has one of the strongest brand identities in DTC food. The product is differentiated, the community is committed, and the brand equity is real. There is no dedicated partnerships operator. Commercial strategy is still founder-dependent. The collab and brand integration potential here is significant and untapped.",
+    "linkedin": "https://linkedin.com/in/anna-parmelee",
+    "instagram": "https://instagram.com/eatfishwife",
+    "website": "https://eatfishwife.com",
     "industry": "Food & Beverage / DTC",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "BevNet discovery",
+    "revenue_est": "$5M-10M",
+    "score": 9,
+    "notes": "No posted role - direct outreach",
     "region": "US",
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "aims",
-    "brand": "Aims",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Mentioned in BevNet coverage. Context: wellwithall founder aims to create \u201cgenerational wellness\u201d with beverage startup for more than 20 years, demond martin helped build brands from the financial end as a senior partner at adage capital m",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Food & Beverage / DTC",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "BevNet discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "create",
-    "brand": "Create",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Mentioned in BevNet coverage. Context: wellwithall founder aims to create \u201cgenerational wellness\u201d with beverage startup for more than 20 years, demond martin helped build brands from the financial end as a senior partner at adage capital m",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Food & Beverage / DTC",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "BevNet discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "generational-wellness",
-    "brand": "Generational Wellness",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Mentioned in BevNet coverage. Context: wellwithall founder aims to create \u201cgenerational wellness\u201d with beverage startup for more than 20 years, demond martin helped build brands from the financial end as a senior partner at adage capital m",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Food & Beverage / DTC",
-    "revenue_est": "",
-    "score": 10,
-    "notes": "BevNet discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "highsnobiety-david-fischer",
@@ -337,7 +277,27 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "everyday-dose-jack-savage",
+    "brand": "Everyday Dose",
+    "founder": "Jack Savage",
+    "contact": "Jack Savage",
+    "contact_title": "Founder / CEO",
+    "gap": "Everyday Dose is building in the functional coffee alternative space with a strong product and growing DTC presence. Small team, founder-operated, no dedicated partnerships or commercial infrastructure operator.",
+    "linkedin": "",
+    "instagram": "https://instagram.com/everydaydose",
+    "website": "https://everydaydose.com",
+    "industry": "Food & Beverage / Wellness",
+    "revenue_est": "$2M-8M",
+    "score": 9,
+    "notes": "Named target \u2014 resume ready",
+    "region": "US",
+    "fractional_role": "Fractional Head of Partnerships",
+    "headcount": "5-15",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
   },
   {
     "id": "heart---soil-paul-saladino",
@@ -357,7 +317,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "howler-brothers-adam-olson",
@@ -377,7 +337,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "surely-brandon-joldersma",
@@ -397,7 +357,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "4-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "gorgie-michelle-cordeiro-grant",
@@ -417,7 +377,7 @@
     "fractional_role": "Fractional Head of Influencer & Creator Partnerships",
     "headcount": "15-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "sunwink-eliza-ganesh",
@@ -437,7 +397,7 @@
     "fractional_role": "Fractional CMO / Head of Brand Partnerships",
     "headcount": "12",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "pilgrim-surf---supply-chris-gentile",
@@ -457,7 +417,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & Retail Expansion",
     "headcount": "7-9",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "bandit-running-nils-arend",
@@ -477,7 +437,7 @@
     "fractional_role": "Fractional Brand & Partnerships Operator",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "popagenda-gen-miller",
@@ -497,7 +457,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "midwest-games-adam-orth",
@@ -517,7 +477,47 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "taika-kal-freese",
+    "brand": "Taika",
+    "founder": "Kal Freese",
+    "contact": "Kal Freese",
+    "contact_title": "Co-Founder / CEO",
+    "gap": "Taika is a functional coffee brand with a strong aesthetic identity and a clear point of view. Early stage, founder-operated, no dedicated partnerships or GTM operator. Exactly the profile for a fractional engagement.",
+    "linkedin": "",
+    "instagram": "https://instagram.com/drinktaika",
+    "website": "https://taika.co",
+    "industry": "Food & Beverage / DTC",
+    "revenue_est": "$1M-5M",
+    "score": 8,
+    "notes": "Early stage \u2014 high responsiveness likelihood",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "clevr-blends-hannah-mendoza",
+    "brand": "Clevr Blends",
+    "founder": "Hannah Mendoza",
+    "contact": "Hannah Mendoza",
+    "contact_title": "Co-Founder / CEO",
+    "gap": "Clevr Blends has built a distinctive brand in functional lattes with strong celebrity endorsement and community. The commercial infrastructure is thin. No dedicated partnerships operator.",
+    "linkedin": "",
+    "instagram": "https://instagram.com/clevrblends",
+    "website": "https://clevrblends.com",
+    "industry": "Food & Beverage / Wellness",
+    "revenue_est": "$2M-8M",
+    "score": 8,
+    "notes": "Early stage \u2014 high responsiveness likelihood",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
   },
   {
     "id": "dieux-skin-charlotte-palermino",
@@ -537,7 +537,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "whitethorn-games-matthew-white",
@@ -557,7 +557,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "pangaia-amanda-parkes",
@@ -577,7 +577,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "represent-george-heaton",
@@ -597,7 +597,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "lomi-matt-bertulli",
@@ -617,7 +617,7 @@
     "fractional_role": "Fractional Head of Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "canopy-ken-berkun",
@@ -637,7 +637,7 @@
     "fractional_role": "Fractional GTM Strategist",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "aura-bora-paul-voge",
@@ -657,7 +657,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships",
     "headcount": "15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "odyssey-elixir-scott-frohman",
@@ -677,7 +677,7 @@
     "fractional_role": "Fractional Head of Creator & Brand Partnerships",
     "headcount": "10-18",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "wynk-casey-parzych",
@@ -697,7 +697,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM Strategy",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "alder-apparel-mikayla-wujec",
@@ -717,7 +717,7 @@
     "fractional_role": "Fractional Head of Partnerships / Fractional CMO",
     "headcount": "6",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "akupara-games-david-logan",
@@ -737,7 +737,7 @@
     "fractional_role": "Fractional Head of Business Development & Developer Partnerships",
     "headcount": "20-44",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "matter-of-fact-paul-baek",
@@ -757,7 +757,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships / Fractional CMO",
     "headcount": "16",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "corridor-nyc-dan-snyder",
@@ -777,7 +777,7 @@
     "fractional_role": "Fractional Head of Partnerships & Brand Strategy",
     "headcount": "17",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "adsum-pete-macnee",
@@ -797,7 +797,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships",
     "headcount": "5-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "metalwood-studio-cole-young",
@@ -817,7 +817,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM Strategy",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "blackstock---weber-chris-echevarria",
@@ -837,7 +837,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & GTM",
     "headcount": "7",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "paravel-indr--rockefeller",
@@ -857,7 +857,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "pakt-chad-rubin",
@@ -877,7 +877,7 @@
     "fractional_role": "Fractional Brand & GTM Operator",
     "headcount": "3-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "janji-dave-spandorfer",
@@ -897,7 +897,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "museum-of-peace-and-quiet-aaron-bondarof",
@@ -917,7 +917,7 @@
     "fractional_role": "Fractional Brand Partnerships & Collabs",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "blackbird-spyplane-jonah-weiner",
@@ -937,7 +937,7 @@
     "fractional_role": "Fractional Commercial Partnerships",
     "headcount": "2-5",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "ghostly-international-sam-valenti-iv",
@@ -957,15 +957,215 @@
     "fractional_role": "Fractional Brand Partnerships & Licensing",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "following-september",
-    "brand": "Following September",
+    "id": "legend",
+    "brand": "Legend",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: imagines the archival gel-trainer ds 14 through a contemporary balletcore lens. following september's trio of black, silver, and cream releases, the japanese sportswear label conti",
+    "gap": "Independent music entity with commercial potential. Context: eo goes viral: 'i can't help myself'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\n\t\t\n\t\t\t\t\tjohn legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "mourns",
+    "brand": "Mourns",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: viral: 'i can't help myself'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\n\t\t\n\t\t\t\t\tjohn legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "father",
+    "brand": "Father",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: 'i can't help myself'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\n\t\t\n\t\t\t\t\tjohn legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan indepen",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "heartbreaking",
+    "brand": "Heartbreaking",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: elf'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\n\t\t\n\t\t\t\t\tjohn legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan independent festival conc",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "tribute",
+    "brand": "Tribute",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: john legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan independent festival conceived of and l",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "remember",
+    "brand": "Remember",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: john legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan independent festival conceived of and led by bpm festival",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "crying",
+    "brand": "Crying",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: john legend mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan independent festival conceived of and led by bpm festival co-found",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "much",
+    "brand": "Much",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: end mourns father's death in heartbreaking tribute: 'i can't remember crying so much'\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\tan independent festival conceived of and led by bpm festival co-founder philip",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "philip",
+    "brand": "Philip",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: an independent festival conceived of and led by bpm festival co-founder philip pulitano, the 5th element was set to hold its second edition jan. 7-11 at locations around sa",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "pulitano",
+    "brand": "Pulitano",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Independent music entity with commercial potential. Context: an independent festival conceived of and led by bpm festival co-founder philip pulitano, the 5th element was set to hold its second edition jan. 7-11 at locations around san juan,",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Music / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Music/culture press discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "billie-eilish",
+    "brand": "Billie Eilish",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: versary.simultaneously, bape\u00ae has also brought its longstanding connection with billie eilish full circle with the limited-edition bape\u00ae x billie collection. having embraced oversi",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -977,15 +1177,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "japanese",
-    "brand": "Japanese",
+    "id": "billie-collection",
+    "brand": "BILLIE Collection",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: core lens. following september's trio of black, silver, and cream releases, the japanese sportswear label continues to cement the low-profile redesign as a core fixture within its",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ding connection with billie eilish full circle with the limited-edition bape\u00ae x billie collection. having embraced oversized menswear, hoodies and jackets since her earliest days i",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -997,15 +1197,95 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "model",
-    "brand": "Model",
+    "id": "having",
+    "brand": "Having",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: h billie eilish full circle with the limited-edition bape\u00ae x billie collection. having embraced oversized menswear, hoodies and jackets since her earliest days in music, the 10-tim",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "grammy",
+    "brand": "GRAMMY",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: zed menswear, hoodies and jackets since her earliest days in music, the 10-time grammy\u00ae artist infused her distinctive personal style into a capsule collection of tees, hoodies, sh",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "collection",
+    "brand": "Collection",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: nnection with billie eilish full circle with the limited-edition bape\u00ae x billie collection. having embraced oversized menswear, hoodies and jackets since her earliest days in music",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "colm-dillane",
+    "brand": "Colm Dillane",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: h the kidsuper logo at the heel. to bring the release to life, kidsuper founder colm dillane led a heartfelt campaign featuring a grandmother from each of the 48 represented countr",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Streetwear / Fashion / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "most-important",
+    "brand": "Most Important",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: the 14 most important music-fashion crossovers of 2026 the [insert fashion brand here] x [insert musician here] crossover is an artform, a worlds-collide moment that hinges on a co",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1017,15 +1297,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "this-london",
-    "brand": "This London",
+    "id": "music",
+    "brand": "Music",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: the 14 most important music-fashion crossovers of 2026 the [insert fashion brand here] x [insert musician here] crossover is an artform, a worlds-collide moment that hinges on a co",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1037,15 +1317,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "chef-goes",
-    "brand": "Chef Goes",
+    "id": "fashion-crossovers",
+    "brand": "Fashion Crossovers",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: the 14 most important music-fashion crossovers of 2026 the [insert fashion brand here] x [insert musician here] crossover is an artform, a worlds-collide moment that hinges on a co",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1057,15 +1337,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "through",
-    "brand": "Through",
+    "id": "most",
+    "brand": "Most",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: the 14 most important music-fashion crossovers of 2026 the [insert fashion brand here] x [insert musician here] crossover is an artform, a worlds-collide moment that hinges on a co",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1077,15 +1357,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "black",
-    "brand": "Black",
+    "id": "select",
+    "brand": "Select",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: he brand\u2019s first time collaborating with a musician for a custom on-stage look. select pieces were reimagined for purchase, and all were displayed in both brooklyn and london at th",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1097,15 +1377,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "shirts",
-    "brand": "Shirts",
+    "id": "banner-year",
+    "brand": "Banner Year",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: quavo, and production from pharrell. oh, and pz\u2019 also walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1117,15 +1397,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "week-long",
-    "brand": "Week Long",
+    "id": "capped",
+    "brand": "Capped",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: oduction from pharrell. oh, and pz\u2019 also walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s a-list chaot",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1137,15 +1417,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "dirik",
-    "brand": "Dirik",
+    "id": "dream",
+    "brand": "Dream",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ugh 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, working in a kitchen was less of a career",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: m pharrell. oh, and pz\u2019 also walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s a-list chaotic-good-chao",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1157,15 +1437,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "london",
-    "brand": "London",
+    "id": "blunt",
+    "brand": "Blunt",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: model\u2019s own: this london chef goes through 8 or 9 black t-shirts a week long before the chef and kid co-founder serta\u00e7 dirik began reshaping london\u2019s modern culinary landscape, wor",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: rell. oh, and pz\u2019 also walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s a-list chaotic-good-chaotic-ev",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -1177,7 +1457,47 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "rotation-holiday",
+    "brand": "Rotation Holiday",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: oh, and pz\u2019 also walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s a-list chaotic-good-chaotic-evil cha",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Fashion / Menswear / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "campaignugg",
+    "brand": "CampaignUGG",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: walked in the show.\u00a0ugg\u2019s banner year, capped by a dream-blunt-rotation holiday campaignugg hit every single corner of music\u2019s a-list chaotic-good-chaotic-evil chart for its annual",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Fashion / Menswear / Culture",
+    "revenue_est": "",
+    "score": 8,
+    "notes": "Fashion/streetwear media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
   },
   {
     "id": "joystick-ventures",
@@ -1197,7 +1517,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "fellow-traveller-chris-wright",
@@ -1217,7 +1537,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "beehiiv-tyler-denk",
@@ -1237,47 +1557,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "rowing-blazers-jack-carlson",
-    "brand": "Rowing Blazers",
-    "founder": "Jack Carlson",
-    "contact": "Jack Carlson",
-    "contact_title": "Founder / Creative Director",
-    "gap": "Rowing Blazers has built one of the most culturally resonant menswear brands in the market. The collaboration catalog is impressive but the commercial infrastructure behind partnerships is still founder-driven.",
-    "linkedin": "",
-    "instagram": "https://instagram.com/rowingblazers",
-    "website": "https://rowingblazers.com",
-    "industry": "Fashion / Apparel",
-    "revenue_est": "$5M-15M",
-    "score": 7,
-    "notes": "",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "madhappy-peiman-raf",
-    "brand": "Madhappy",
-    "founder": "Peiman Raf",
-    "contact": "Peiman Raf",
-    "contact_title": "Co-Founder / CEO",
-    "gap": "Madhappy has made mental health feel like a lifestyle position rather than a category. The brand equity is real. The partnership and commercial infrastructure is still founder-operated below the brand's potential.",
-    "linkedin": "",
-    "instagram": "https://instagram.com/madhappy",
-    "website": "https://madhappy.com",
-    "industry": "Fashion / Mental Health",
-    "revenue_est": "$10M-30M",
-    "score": 7,
-    "notes": "",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "criquet-shirts-billy-nachman",
@@ -1297,7 +1577,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "freedom-games",
@@ -1317,7 +1597,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "ganni-ditte-reffstrup",
@@ -1337,7 +1617,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "monocle-tyler-brule",
@@ -1357,7 +1637,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "public-goods-morgan-hirsh",
@@ -1377,7 +1657,7 @@
     "fractional_role": "Fractional Head of Brand",
     "headcount": "10-25",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "graffiti-games-mihalis-belantis",
@@ -1397,7 +1677,7 @@
     "fractional_role": "Fractional Head of BD & Publisher Relations",
     "headcount": "1-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "dehen-1920-gary-hilde",
@@ -1417,7 +1697,7 @@
     "fractional_role": "Fractional Head of Brand Partnerships & Creator Strategy",
     "headcount": "11-35",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "abroad",
@@ -1437,7 +1717,7 @@
     "fractional_role": "Fractional Partnerships & Brand",
     "headcount": "2-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "ciele-athletics-mike-giles",
@@ -1457,7 +1737,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "rabbit-running-monica-devreese",
@@ -1477,7 +1757,7 @@
     "fractional_role": "Fractional Brand & GTM",
     "headcount": "10-20",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "awake-ny-angelo-baque",
@@ -1497,7 +1777,7 @@
     "fractional_role": "Fractional Brand & Partnerships Operator",
     "headcount": "5-12",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "noon-goons-andrew-morrison",
@@ -1517,7 +1797,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "3-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "dirt-kate-lindsay",
@@ -1537,7 +1817,7 @@
     "fractional_role": "Fractional Brand & Partnerships",
     "headcount": "2-5",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "every-dan-shipper",
@@ -1557,27 +1837,7 @@
     "fractional_role": "Fractional Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "numero-group-ken-shipley",
-    "brand": "Numero Group",
-    "founder": "Ken Shipley",
-    "contact": "Ken Shipley",
-    "contact_title": "Co-Founder",
-    "gap": "Numero Group is one of the most culturally important reissue labels operating right now. Deep curatorial identity, devoted collector audience, and incredible visual output. The commercial partnership layer \u2014 brand collabs, licensing, cultural integrations \u2014 is essentially nonexistent. There is a real opportunity to build commercial infrastructure without compromising curatorial integrity.",
-    "linkedin": "",
-    "instagram": "https://instagram.com/numerogroup",
-    "website": "https://numerogroup.com",
-    "industry": "Music / Reissue / Culture",
-    "revenue_est": "$1M-5M",
-    "score": 7,
-    "notes": "Extraordinary curatorial brand \u2014 zero commercial infrastructure",
-    "region": "US",
-    "fractional_role": "Fractional Brand & Commercial Partnerships",
-    "headcount": "5-10",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "indify-will-huston",
@@ -1597,7 +1857,7 @@
     "fractional_role": "Fractional GTM & Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "rogue-territory-kyle-mowat",
@@ -1617,7 +1877,7 @@
     "fractional_role": "Fractional Brand Partnerships & GTM",
     "headcount": "3-10",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "imogene---willie-matt-eddmenson",
@@ -1637,7 +1897,7 @@
     "fractional_role": "Fractional GTM & Brand Partnerships",
     "headcount": "5-15",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "billykirk-chris-bray",
@@ -1657,7 +1917,7 @@
     "fractional_role": "Fractional Brand & Commercial Partnerships",
     "headcount": "3-8",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "humble-games",
@@ -1677,7 +1937,7 @@
     "fractional_role": "Fractional Brand Partnerships & Creator",
     "headcount": "20-50",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "playstack-harvey-elliott",
@@ -1697,7 +1957,7 @@
     "fractional_role": "Fractional Brand & Creator Partnerships (US)",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "blind-barber-jeff-laub",
@@ -1717,7 +1977,7 @@
     "fractional_role": "Fractional Brand & Experiential Partnerships",
     "headcount": "15-30",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "unitedmasters-steve-stoute",
@@ -1737,27 +1997,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "dice-phil-hutcheon",
-    "brand": "DICE",
-    "founder": "Phil Hutcheon",
-    "contact": "Phil Hutcheon",
-    "contact_title": "Founder / CEO",
-    "gap": "DICE is building the ticketing platform for independent music and culture with a genuine community identity. The brand partnership and GTM layer is thin relative to the brand equity in the music space.",
-    "linkedin": "",
-    "instagram": "https://instagram.com/dice_fm",
-    "website": "https://dice.fm",
-    "industry": "Music / Culture",
-    "revenue_est": "$10M-30M",
-    "score": 6,
-    "notes": "",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "puck-jon-kelly",
@@ -1777,7 +2017,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "outdoor-voices",
@@ -1797,7 +2037,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "tecovas-paul-hedrick",
@@ -1817,7 +2057,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "brammer",
@@ -1837,7 +2077,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "wardogs",
@@ -1857,7 +2097,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "bulkhead",
@@ -1877,7 +2117,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "tencent",
@@ -1897,7 +2137,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "splitgate",
@@ -1917,115 +2157,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "mediabase",
-    "brand": "Mediabase",
+    "id": "click",
+    "brand": "Click",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: arts (more than half of which began in the \u201890s) are based on data monitored by mediabase and provided to billboard by luminate. meanwhile, despite increased audio competition from",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Music / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Music/culture press discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "luminate",
-    "brand": "Luminate",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: the \u201890s) are based on data monitored by mediabase and provided to billboard by luminate. meanwhile, despite increased audio competition from streaming and other platforms, radio r",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Music / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Music/culture press discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "meanwhile",
-    "brand": "Meanwhile",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: are based on data monitored by mediabase and provided to billboard by luminate. meanwhile, despite increased audio competition from streaming and other platforms, radio remains a v",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Music / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Music/culture press discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "sony-music",
-    "brand": "Sony Music",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: s and their various publishing and label partners \u2014 warner chappell, kobalt and sony music entertainment. the lawsuit seeks a cut of the royalties from \u201cmoments,\u201d plus unspecified",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Music / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Music/culture press discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "entertainment",
-    "brand": "Entertainment",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Independent music entity with commercial potential. Context: various publishing and label partners \u2014 warner chappell, kobalt and sony music entertainment. the lawsuit seeks a cut of the royalties from \u201cmoments,\u201d plus unspecified financial d",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Music / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Music/culture press discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "beams-japan",
-    "brand": "BEAMS JAPAN",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: needles swaps its signature tricot for orslow selvedge denim in a tracksuit for beams japan. last but not least, shibuya vintage shop blue room resurfaces a 2006 four-way hoodie fr",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ace where it can continue its independent, international and repertory programs.click here to view full gallery at hypebeast",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2037,15 +2177,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "shibuya",
-    "brand": "Shibuya",
+    "id": "sheep-hariko",
+    "brand": "Sheep Hariko",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: t for orslow selvedge denim in a tracksuit for beams japan. last but not least, shibuya vintage shop blue room resurfaces a 2006 four-way hoodie from futura, st\u00fcssy, mhi by maharis",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: hirt, a graphic tee and a keyring.the one piece you won\u2019t find in stores is the sheep hariko. the handmade papier-m\u00e2ch\u00e9 figure has gold horns, a red heart on its chest and the bran",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2057,15 +2197,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "futura",
-    "brand": "Futura",
+    "id": "stray-kids",
+    "brand": "Stray Kids",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ot least, shibuya vintage shop blue room resurfaces a 2006 four-way hoodie from futura, st\u00fcssy, mhi by maharishi and carhartt.check out this week\u2019s 8 drops you don\u2019t want to miss b",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: continents.on the music front, bape\u00ae collaborated with global k-pop phenomenon stray kids, first launching a fall/winter capsule before reuniting with all eight members to front t",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2077,15 +2217,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "maharishi",
-    "brand": "Maharishi",
+    "id": "simultaneously",
+    "brand": "Simultaneously",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: ge shop blue room resurfaces a 2006 four-way hoodie from futura, st\u00fcssy, mhi by maharishi and carhartt.check out this week\u2019s 8 drops you don\u2019t want to miss below.neighborhood x nan",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: erwear, and new bape sta silhouettes celebrating the sneaker\u2019s 25th anniversary.simultaneously, bape\u00ae has also brought its longstanding connection with billie eilish full circle wi",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2097,15 +2237,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "transitioning",
-    "brand": "Transitioning",
+    "id": "continuing",
+    "brand": "Continuing",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: gal filings indicates the studio is preparing a coordinated cross-media launch. transitioning a troubled production into a multi-platform initiative allows lucasfilm to mitigate fe",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: capsule collection of tees, hoodies, shorts, a varsity jacket, and accessories.continuing its run of landmark music partnerships, bape\u00ae joined forces with global superstar lisa to",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2117,15 +2257,15 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
-    "id": "southern",
-    "brand": "Southern",
+    "id": "lisa-camo",
+    "brand": "LISA CAMO",
     "founder": "",
     "contact": "",
     "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: \"555\" across its clothing.snakeskin also places the sneaker within a distinctly southern style tradition, where exotic textures have long signaled status and personal flair. on a s",
+    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: microphone motif and signature beauty mark alongside an exclusive pink bape\u00ae x lisa camo. spanning graphic tees, coordinated camo hoodies and pants, cropped tops, a textured mixed",
     "linkedin": "",
     "instagram": "",
     "website": "",
@@ -2137,87 +2277,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "dressed",
-    "brand": "Dressed",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Emerging fashion or streetwear brand with cultural traction. Context: cement the low-profile redesign as a core fixture within its lifestyle catalog.dressed in head-to-toe tonal palettes, the upcoming drop spans two monochromatic colorways: white an",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Streetwear / Fashion / Culture",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Fashion/streetwear media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "federal-communications",
-    "brand": "Federal Communications",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: spacex seeks fcc approval for 605-satellite moon network spacex has asked the federal communications commission for permission to launch and operate lunarlink, a network of 605 sat",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Creator Economy / Media",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "commission",
-    "brand": "Commission",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: oval for 605-satellite moon network spacex has asked the federal communications commission for permission to launch and operate lunarlink, a network of 605 satellites meant to serv",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Creator Economy / Media",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
-  },
-  {
-    "id": "lunarlink",
-    "brand": "Lunarlink",
-    "founder": "",
-    "contact": "",
-    "contact_title": "",
-    "gap": "Creator economy platform or brand with commercial potential. Context: sked the federal communications commission for permission to launch and operate lunarlink, a network of 605 satellites meant to serve as what it called the \u201ccommunications backbone",
-    "linkedin": "",
-    "instagram": "",
-    "website": "",
-    "industry": "Creator Economy / Media",
-    "revenue_est": "",
-    "score": 6,
-    "notes": "Creator economy media discovery",
-    "region": "US",
-    "fractional_role": "",
-    "headcount": "",
-    "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "artemis",
@@ -2237,7 +2297,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "maduro",
@@ -2257,7 +2317,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "which-founders",
@@ -2277,7 +2337,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "sellers",
@@ -2297,7 +2357,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "coaches",
@@ -2317,7 +2377,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "creators",
@@ -2337,7 +2397,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "tools",
@@ -2357,7 +2417,67 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "boringlaunch",
+    "brand": "Boringlaunch",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: the image keeps the record. an animated gif beats a still.\n\n tools of the week\n boringlaunch \u2014 boost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visu",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Startup",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "boost",
+    "brand": "Boost",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: the record. an animated gif beats a still.\n\n tools of the week\n boringlaunch \u2014 boost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visual stock resear",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Startup",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
+  },
+  {
+    "id": "headsup",
+    "brand": "HeadsUp",
+    "founder": "",
+    "contact": "",
+    "contact_title": "",
+    "gap": "Creator economy platform or brand with commercial potential. Context: if beats a still.\n\n tools of the week\n boringlaunch \u2014 boost your seo and sales\n headsup.bot \u2014 stay ahead of competitors\n stockdrifts \u2014 visual stock research that builds conviction",
+    "linkedin": "",
+    "instagram": "",
+    "website": "",
+    "industry": "Creator Economy / Startup",
+    "revenue_est": "",
+    "score": 6,
+    "notes": "Creator economy media discovery",
+    "region": "US",
+    "fractional_role": "",
+    "headcount": "",
+    "engagement_type": "fractional",
+    "added_date": "2026-12-31"
   },
   {
     "id": "fuse-games",
@@ -2377,7 +2497,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "matt",
@@ -2397,7 +2517,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "webster",
@@ -2417,7 +2537,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "star",
@@ -2437,7 +2557,7 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   },
   {
     "id": "wars",
@@ -2457,6 +2577,6 @@
     "fractional_role": "",
     "headcount": "",
     "engagement_type": "fractional",
-    "added_date": "2026-12-30"
+    "added_date": "2026-12-31"
   }
 ]
